@@ -1,0 +1,100 @@
+
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Web Portofolio</title>
+	
+<head>
+<body background="SkyBackground.JPG" style="margin:0;">
+
+<div style="background:rgba(0,0,0,0.6); padding:20px; justify-content:left;">
+	<style>
+	.navbar {
+	 display:flex;
+	 gap:40px;
+	}
+	.navbar a {
+	 color:white;
+	 text-decoration:none;
+	 font-weight:bold;
+	}
+	.navbar a:hover {
+	 color:yellow;
+	}
+	.dropdown {
+	 position:relative;
+	}
+	.dropdown-content {
+	 display:none;
+	 position:absolute;
+	 background:rgba(0,0,0,0.9);
+	     }
+	.dropdown-content a {
+	 display:block;
+	 padding:8px;
+	 color:white;
+	}
+	.dropdown-content a:hover {
+	 background:rgba(255,255,0,0.2);
+	 color:yellow;
+	}
+	.dropdown:hover .dropdown-content {
+	 display:block;
+	}
+	</style>
+	
+	<div class="navbar">
+		<a href="index.html">Home</a>
+		<a href="galeri.html">Galeri</a>
+		<a href="kontak.html">Kontak</a>
+		<div class="dropdown">
+		 <a href="about.html">About</a>
+		 <div class="dropdown-content">
+		 <a href="pendidikan.html">Pendidikan</a>
+		 <a href="skill.html">Kemampuan</a>
+		 <a href="karya.html">Karya/Prestasi</a>
+		</div>
+		</div>
+	</div>
+</div>
+
+	<style>
+	.gallery-container {
+	  display: grid;
+	  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+	  gap: 30px;
+	}
+	
+	.gallery-container img {
+	  width: 100%;
+	  height: 420px;
+	  object-fit: cover;
+	  border-radius: 13px;
+	  transition: transform 0.3s ease, box-shadow 0.3s ease;
+	  cursor: pointer;
+	}
+	
+	.gallery-container img:hover {
+	  transform: scale(1.05);
+	  box-shadow: 0px 8px 20px rgba(255, 255, 255, 0.2);
+	}
+	</style>
+
+<center>
+	<div class="gallery-container">
+<a href="https://www.instagram.com/albi.mulachela/" target="_blank">
+	<img src="ig.png" alt="Instagram">
+  </a>
+
+<a href="https://www.youtube.com/@rocketboom5649" target="_blank">
+	<img src="yt.png" alt="Youtube">
+  </a>
+  
+<a href="https://open.spotify.com/user/vzhtd89rzeuskgq73jtzb6pi4" target="_blank">
+	<img src="sf.png" alt="Spotify">
+  </a>
+ </div>
+
+</body>
+</html>

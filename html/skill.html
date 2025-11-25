@@ -1,0 +1,119 @@
+
+<html>
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Web Portofolio</title>
+	
+<head>
+<body background="SkyBackground.JPG" style="margin:0;">
+
+<div style="background:rgba(0,0,0,0.6); padding:20px; justify-content:left;">
+	<style>
+	.navbar {
+	 display:flex;
+	 gap:40px;
+	}
+	.navbar a {
+	 color:white;
+	 text-decoration:none;
+	 font-weight:bold;
+	}
+	.navbar a:hover {
+	 color:yellow;
+	}
+	.dropdown {
+	 position:relative;
+	}
+	.dropdown-content {
+	 display:none;
+	 position:absolute;
+	 background:rgba(0,0,0,0.9);
+	     }
+	.dropdown-content a {
+	 display:block;
+	 padding:8px;
+	 color:white;
+	}
+	.dropdown-content a:hover {
+	 background:rgba(255,255,0,0.2);
+	 color:yellow;
+	}
+	.dropdown:hover .dropdown-content {
+	 display:block;
+	}
+	</style>
+	
+	<div class="navbar">
+		<a href="index.html">Home</a>
+		<a href="galeri.html">Galeri</a>
+		<a href="kontak.html">Kontak</a>
+		<div class="dropdown">
+		 <a href="about.html">About</a>
+		 <div class="dropdown-content">
+		 <a href="pendidikan.html">Pendidikan</a>
+		 <a href="skill.html">Kemampuan</a>
+		 <a href="karya.html">Karya/Prestasi</a>
+		</div>
+		</div>
+	</div>
+</div>
+
+<style>
+	.kotak-wrapper {
+	 display: flex;
+	 justify-content: center;
+	 flex-wrap: wrap;
+	 gap: 20px;
+	 margin-top: 30px;
+	 align-items: stretch;
+	}
+	
+	.kotak {
+	 border: 2px solid black;
+	 background: lightgray;
+	 color: black;
+	 width: 300px;
+	 transition: 0.3s;
+	 text-align: center;
+	 border-radius: 10px;
+	 display: flex;
+	 flex-direction: column;
+	}
+	
+	.kotak img {
+	 width: 230px;
+	 height: 180px;
+	 object-fit: cover;
+	 border-radius: 5px;
+	 margin: 0 auto;
+	}
+	
+	.kotak:hover {
+	 transform: scale(1.1);
+	 background: white;
+	 box-shadow: 15px 15px 15px gray;
+	 border-color: darkgray;
+	}
+</style>
+<div class="kotak-wrapper">
+
+	<div class="kotak">
+	 <img src="d.jpg">
+	 <p> MAMPU BERDAGANG </p>
+	</div>
+	
+	<div class="kotak">
+	 <img src="a.jpg">
+	 <p> MAMPU MENGGAMBAR </p>
+	</div>
+	
+	<div class="kotak">
+	 <img src="p.jpg">
+	 <p> MAMPU MENANAM TANAMAN </p>
+	</div>
+</div>
+
+
+</body>
+</html>
